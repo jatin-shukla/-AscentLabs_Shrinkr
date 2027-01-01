@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f5f7fa"><title>Shrinkr — Your links, simplified.</title><link rel="stylesheet" href="/style.css"><script defer src="/app.js"></script></head>
+<body>
+<header><div class="nav"><a class="brand" href="/"><span class="brand-symbol" aria-hidden="true">s.</span>Shrinkr</a><span class="nav-note"><span></span> Your personal link desk</span></div></header>
+<main class="page">
+<section class="hero"><div class="intro"><div class="kicker">A LITTLE LESS CLUTTER</div><h1>Big links.<br>Small footprints.</h1><p>Turn a messy URL into a short, shareable link. Your clicks stay counted along the way.</p></div>
+<div class="create-card"><h2>Create a short link</h2><form id="link-form">
+<label for="long-url">Paste your long URL</label><input type="url" required maxlength="2048" id="long-url" placeholder="https://example.com/a-very-long-link" autocomplete="off">
+<label for="custom-code">Custom short code <span>(optional)</span></label><div class="prefix"><span>/s/</span><input id="custom-code" maxlength="24" placeholder="my-project" autocomplete="off" spellcheck="false"></div>
+<p class="hint">3–24 letters, numbers, hyphens or underscores.</p><button class="primary" id="create" type="submit">Shorten link</button><p id="form-message" class="form-message" role="alert"></p></form>
+<div id="result" class="result" hidden><label for="new-link">Your short link</label><div class="result-row"><input id="new-link" readonly><button id="copy-result" type="button" class="copy">Copy</button></div><a id="test-link" target="_blank" rel="noopener noreferrer">Test redirect</a></div></div></section>
+<section class="section-title"><div><h2>Your links</h2><p>Links created in this browser. Refresh to see the latest clicks.</p></div><button class="secondary" id="refresh" type="button">Refresh counts</button></section>
+<section class="metrics" aria-label="Link activity"><div><span>Links created</span><strong id="link-count">—</strong></div><div><span>Total clicks</span><strong id="click-count">—</strong></div><div class="accent"><span>Most clicked</span><strong id="top-link">—</strong></div></section>
+<section class="table-card"><div id="list-message" role="status"></div><div id="link-list"></div></section>
+<footer>Short links redirect through the server. Dashboard history is specific to this browser.</footer>
+</main><div id="toast" role="status" hidden></div>
+</body></html>
